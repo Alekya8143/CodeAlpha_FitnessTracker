@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CodeAlpha_FitnessTracker/static/css/main.6366bd6e.css",
+    "main.js": "/CodeAlpha_FitnessTracker/static/js/main.1bbba734.js",
+    "static/js/453.7bb9eb06.chunk.js": "/CodeAlpha_FitnessTracker/static/js/453.7bb9eb06.chunk.js",
+    "index.html": "/CodeAlpha_FitnessTracker/index.html",
+    "main.6366bd6e.css.map": "/CodeAlpha_FitnessTracker/static/css/main.6366bd6e.css.map",
+    "main.1bbba734.js.map": "/CodeAlpha_FitnessTracker/static/js/main.1bbba734.js.map",
+    "453.7bb9eb06.chunk.js.map": "/CodeAlpha_FitnessTracker/static/js/453.7bb9eb06.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6366bd6e.css",
+    "static/js/main.1bbba734.js"
+  ]
+}
