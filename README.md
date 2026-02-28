@@ -1,44 +1,65 @@
-# CodeAlpha Fitness Tracker Dashboard
+🏃 CodeAlpha Fitness Tracker
+ 🔹 Project Overview
+The **Fitness Tracker** is a responsive web application developed as part of the **CodeAlpha Internship Program**.
 
-## Description
-This Fitness Tracker Dashboard is developed using React JS as part of the CodeAlpha Internship Program.  
-It allows users to log workouts, track calories burned, count steps, and monitor daily fitness progress.
+This application allows users to track daily fitness activities, workouts, and progress using a simple and interactive interface.
 
----
+ 🚀 Live Demo
+👉 https://alekya8143.github.io/CodeAlpha_FitnessTracker/
 
-## Features
-- Add workout manually
-- Track duration, calories, and steps
-- Daily summary dashboard
-- Progress bar for calorie goal
-- Delete workout option
-- Data stored using LocalStorage
-- Clean and user-friendly UI
+ ✨ Features
+✅ Add fitness activities  
+✅ Track workouts  
+✅ Calories tracking  
+✅ Responsive Design  
+✅ User-friendly Interface  
 
----
+ 🛠️ Technologies Used
 
-## Technologies Used
 - React JS
-- JavaScript
-- HTML
-- CSS
-- LocalStorage
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Git & GitHub
+- GitHub Pages
 
----
+ 📂 Project Structure
+CodeAlpha_FitnessTracker/
+│
+├── public/
+├── src/
+│ ├── App.js
+│ ├── index.js
+│
+├── package.json
+└── README.md
 
-## How to Run
-
-1. Install dependencies:
-npm install
-
-2. Start the app:
-npm start
-
-App runs at:
+⚙️ Installation & Setup
+ -> Clone repository
+  git clone https://github.com/Alekya8143/CodeAlpha_FitnessTracker.git
+ -> Navigate folder
+ cd CodeAlpha_FitnessTracker
+ -> Install dependencies
+ npm install
+ -> Run project
+ npm start
+ App runs at:
 http://localhost:3000
 
----
+ 🌐 Deployment
+Deployed using **GitHub Pages**.
 
-## Developed By
-Golla Alekya 
-CodeAlpha Internship – 2026
+ 👩‍💻 Author
+Alekya Golla  
+CodeAlpha Internship Project
+
+ 📄 License
+Educational and internship purposes only.
+
+
+ 
+
+
+
+
+ 
